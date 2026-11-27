@@ -1,9 +1,15 @@
 {
-  "versionCode": 2,
-  "versionName": "1.4",
-  "notes": "热更新上线 · 矢量图标 · 输入习惯学习 · 键盘小猫 · 剪贴板上限 99",
-  "size": 2814508,
-  "sha256": "d702fc9d444df6bee0d601be695095b7833d8a20a8a17a5c8e9e5000093150da",
+  "versionCode": 3,
+  "versionName": "1.5",
+  "notes": "联想上线 · 国内多镜像热更新 · 矢量图标 · 键盘小猫",
+  "size": 2818687,
+  "sha256": "97677ae0c269d8504e146acbe0d35c675869d61417305df8db8e85dffed9398c",
   "url": "https://cdn.jsdelivr.net/gh/rexinn60-bot/qingyu-ime-release@main/qingyu-ime.apk",
-  "urlFallback": "https://raw.githubusercontent.com/rexinn60-bot/qingyu-ime-release/main/qingyu-ime.apk"
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/rexinn60-bot/qingyu-ime-release@main/qingyu-ime.apk",
+    "https://fastly.jsdelivr.net/gh/rexinn60-bot/qingyu-ime-release@main/qingyu-ime.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/rexinn60-bot/qingyu-ime-release/main/qingyu-ime.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/rexinn60-bot/qingyu-ime-release/main/qingyu-ime.apk",
+    "https://raw.githubusercontent.com/rexinn60-bot/qingyu-ime-release/main/qingyu-ime.apk"
+  ]
 }
