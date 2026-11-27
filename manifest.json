@@ -1,0 +1,9 @@
+{
+  "versionCode": 2,
+  "versionName": "1.4",
+  "notes": "热更新上线 · 矢量图标 · 输入习惯学习 · 键盘小猫 · 剪贴板上限 99",
+  "size": 2814508,
+  "sha256": "d702fc9d444df6bee0d601be695095b7833d8a20a8a17a5c8e9e5000093150da",
+  "url": "https://cdn.jsdelivr.net/gh/rexinn60-bot/qingyu-ime-release@main/qingyu-ime.apk",
+  "urlFallback": "https://raw.githubusercontent.com/rexinn60-bot/qingyu-ime-release/main/qingyu-ime.apk"
+}
