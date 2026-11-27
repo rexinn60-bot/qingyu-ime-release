@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.5",
-  "notes": "联想上线 · 国内多镜像热更新 · 矢量图标 · 键盘小猫",
-  "size": 2818809,
-  "sha256": "7ba2b6e1028f944dea4da4d345e8388bdeb2155de909c1e57defb5e0918825fa",
+  "versionCode": 4,
+  "versionName": "1.6",
+  "notes": "上滑输符号（参照 Fcitx5 for Android）· 光标步长 10dp · 联想 · 多镜像更新",
+  "size": 2819889,
+  "sha256": "c98d40713ea84aafe8f32f0cbea6dd5f1ac3545cd3846d197811c1fa20818d23",
   "url": "https://cdn.jsdelivr.net/gh/rexinn60-bot/qingyu-ime-release@main/qingyu-ime.apk",
   "urls": [
     "https://cdn.jsdelivr.net/gh/rexinn60-bot/qingyu-ime-release@main/qingyu-ime.apk",
